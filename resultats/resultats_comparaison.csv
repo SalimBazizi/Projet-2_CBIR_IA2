@@ -1,0 +1,13 @@
+Descripteur,Modele,Accuracy,Precision,Recall,F1-Score
+glcm,DecisionTree,0.1125,0.1273,0.1125,0.1158
+glcm,RandomForest,0.1458,0.1547,0.1458,0.1464
+glcm,SVM,0.0917,0.1492,0.0917,0.0862
+haralick,DecisionTree,0.2083,0.2216,0.2083,0.2089
+haralick,RandomForest,0.3375,0.3715,0.3375,0.3431
+haralick,SVM,0.1667,0.1616,0.1667,0.1479
+bit,DecisionTree,0.3083,0.3144,0.3083,0.304
+bit,RandomForest,0.4125,0.431,0.4125,0.4077
+bit,SVM,0.2417,0.2517,0.2417,0.2352
+concat,DecisionTree,0.2583,0.261,0.2583,0.2516
+concat,RandomForest,0.4375,0.4545,0.4375,0.4293
+concat,SVM,0.175,0.1833,0.175,0.1652

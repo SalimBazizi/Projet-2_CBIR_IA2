@@ -1,0 +1,3 @@
+Meilleur descripteur : concat
+Meilleur modele : RandomForest
+Accuracy : 0.4375

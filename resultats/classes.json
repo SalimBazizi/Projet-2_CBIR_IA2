@@ -1,0 +1,22 @@
+{
+    "bear": 0,
+    "bee": 1,
+    "beetle": 2,
+    "bison": 3,
+    "boar": 4,
+    "butterfly": 5,
+    "cat": 6,
+    "caterpillar": 7,
+    "chimpanzee": 8,
+    "cockroach": 9,
+    "cow": 10,
+    "coyote": 11,
+    "crab": 12,
+    "crow": 13,
+    "deer": 14,
+    "dog": 15,
+    "dolphin": 16,
+    "donkey": 17,
+    "dragonfly": 18,
+    "duck": 19
+}

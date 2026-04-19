@@ -1,0 +1,5 @@
+env_IA2_P2/
+.venv/
+__pycache__/
+*.pyc
+*.pdf
